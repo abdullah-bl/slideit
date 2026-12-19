@@ -40,3 +40,7 @@ surge <المجلد> slideit.surge.sh
 | `js/store.js` | التخزين في IndexedDB |
 
 مكتبات تصدير PPTX تُحمَّل عند الحاجة من مجلد `vendor/` إن وُجد، وإلا من الإنترنت.
+
+## الترخيص
+
+MIT. راجع ملف [LICENSE](LICENSE).
