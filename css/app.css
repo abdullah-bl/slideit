@@ -35,6 +35,8 @@ svg{flex:none}
 .tb-ic{width:38px;height:38px;border-radius:10px;border:0;background:transparent;display:grid;place-items:center;color:var(--ui-mute)}
 .tb-ic:hover{background:var(--ui-bg);color:var(--ui-ink)}
 .tb-ic:disabled{opacity:.35;pointer-events:none}
+.tb-ic.gh{text-decoration:none}
+.tb-ic.gh svg{fill:currentColor;stroke:none;width:20px;height:20px}
 
 /* مساحة العمل */
 .work{height:calc(100vh - 58px);display:grid;grid-template-columns:236px minmax(0,1fr) 360px}
