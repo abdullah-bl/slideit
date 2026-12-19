@@ -1,0 +1,6 @@
+.claude/settings.local.json
+.tmp-test/
+CNAME
+.DS_Store
+Thumbs.db
+node_modules/
